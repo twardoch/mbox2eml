@@ -19,9 +19,9 @@ Portable, yes. Useful, no. Modern mail clients, archivers, and search tools want
 ## What it does
 
 1. Reads the entire mbox file into memory.
-2. Walks it looking for `From <sender> <timestamp>` boundary lines.
-3. Slices each detected message into its own string.
-4. Writes them out as `email_1.eml`, `email_2.eml`, … in parallel across every CPU core.
+1. Walks it looking for `From <sender> <timestamp>` boundary lines.
+1. Slices each detected message into its own string.
+1. Writes them out as `email_1.eml`, `email_2.eml`, … in parallel across every CPU core.
 
 A 10 GB mbox with half a million messages finishes in seconds on modern hardware, provided you have the RAM to hold the input file.
 

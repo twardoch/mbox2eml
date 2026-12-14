@@ -26,9 +26,9 @@ Output filenames are `email_1.eml` through `email_N.eml`, numbered in the order 
 
 ## Exit codes
 
-| Code | Meaning |
-|------|---------|
-| `0`  | All messages extracted and written successfully. |
+| Code | Meaning                                                                                                       |
+| ---- | ------------------------------------------------------------------------------------------------------------- |
+| `0`  | All messages extracted and written successfully.                                                              |
 | `1`  | Bad arguments, missing input file, un-writable output directory, or one or more `.eml` files failed to write. |
 
 Every failed write is logged to stderr and counted; the run ends with a non-zero exit code so scripts and CI can detect a partial extraction.

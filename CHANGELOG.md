@@ -7,6 +7,7 @@ All notable changes to `mbox2eml` are documented here. The format follows
 ## [Unreleased]
 
 ### Changed
+
 - Build now targets **C++23** consistently. The Makefile used `-std=c++20`
   while the README and source header advertised C++23; all three now agree.
 - Makefile hardened: `CXX`/`CXXFLAGS`/`PREFIX` are overridable, targets are
@@ -20,12 +21,14 @@ All notable changes to `mbox2eml` are documented here. The format follows
   (unnecessary since GCC 9).
 
 ### Added
+
 - Jekyll + Just-the-Docs documentation site under `docs/` (Home, Usage,
   How it works).
 - Project icon at `docs/assets/icon.png`.
 - `CHANGELOG.md` and `TODO.md`.
 
 ### Fixed
+
 - `.gitignore` now covers `.DS_Store`, `build/`, and object files, so the macOS
   Finder metadata that kept getting committed stays out of the tree.
 

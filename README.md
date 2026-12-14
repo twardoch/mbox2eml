@@ -15,9 +15,9 @@ The format is portable but useless for anything else. Modern email clients, mail
 ## What it does
 
 1. Reads the entire mbox file into memory.
-2. Walks through it looking for `From <sender> <timestamp>` boundary lines.
-3. Slices each detected message into its own string.
-4. Writes them out as `email_1.eml`, `email_2.eml`, … in parallel across all CPU cores.
+1. Walks through it looking for `From <sender> <timestamp>` boundary lines.
+1. Slices each detected message into its own string.
+1. Writes them out as `email_1.eml`, `email_2.eml`, … in parallel across all CPU cores.
 
 A 10 GB mbox with 500,000 messages takes seconds on modern hardware, not hours — provided you have the RAM to hold the input file.
 
